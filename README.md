@@ -2,6 +2,8 @@
 
 사람들이 어디서 막히는지 **통계와 공공데이터, 기존 서비스 비교**로 확인하고, 필요한 콘텐츠와 기능을 기획합니다. AI로 직접 만들어 결과까지 점검합니다.
 
+**[웹 포트폴리오 보기 →](https://hayoung-create.github.io/portfolio/)**
+
 ## 대표 프로젝트
 
 <a href="https://hayoung-create.github.io/Joseon_Essay_Contest/"><img src="./assets/joseon.png" width="100%" alt="조선논술대전: 직접 쓰고 고치며 배우는 AI 논술 학습 앱. 1 불편을 찾다: 글을 AI에 맡기는 학생은 많은데 논술을 배울 곳은 대도시에 몰려 있습니다. 2 자료로 확인하다: AI를 쓰는 중3~고3 중 숙제·수행평가 글을 AI에 맡긴 비율 56.3%, 논술전형 신입생 중 읍·면 지역 고교 출신 비율 2.8%. 3 서비스를 기획하다: 기존 서비스 3종과 비교한 뒤 대신 써 주지 않고 질문으로 돕기로 했습니다. 4 결과로 점검하다: 앱에서 바로 쓸 수 있는 논제 0/30에서 30/30, 틀린 맞춤법을 쓴 그대로 읽기 8/20에서 16/20"></a>
@@ -49,4 +51,5 @@
 
 ## 연락처
 
-이메일　[daiyoung1129@gmail.com](mailto:daiyoung1129@gmail.com)
+**웹 포트폴리오**　[hayoung-create.github.io/portfolio](https://hayoung-create.github.io/portfolio/)<br>
+**이메일**　[daiyoung1129@gmail.com](mailto:daiyoung1129@gmail.com)
