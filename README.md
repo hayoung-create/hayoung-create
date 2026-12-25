@@ -6,7 +6,7 @@
 
 ## 대표 프로젝트
 
-<a href="https://hayoung-create.github.io/Joseon_Essay_Contest/"><img src="./assets/joseon.png" width="100%" alt="조선논술대전: 직접 쓰고 고치며 배우는 AI 논술 학습 앱. 1 불편을 찾다: 글을 AI에 맡기는 학생은 많은데 논술을 배울 곳은 대도시에 몰려 있습니다. 2 자료로 확인하다: AI를 쓰는 중3~고3 중 숙제·수행평가 글을 AI에 맡긴 비율 56.3%, 논술전형 신입생 중 읍·면 지역 고교 출신 비율 2.8%. 3 서비스를 기획하다: 기존 서비스 3종과 비교한 뒤 대신 써 주지 않고 질문으로 돕기로 했습니다. 4 결과로 점검하다: 앱에서 바로 쓸 수 있는 논제 0/30에서 30/30, 틀린 맞춤법을 쓴 그대로 읽기 8/20에서 16/20"></a>
+<a href="https://hayoung-create.github.io/Joseon_Essay_Contest/"><img src="./assets/joseon.png" width="100%" alt="조선논술대전: 직접 쓰고 고치며 배우는 AI 논술 학습 앱. 1 불편을 찾다: 글을 AI에 맡기는 학생은 많은데 논술을 배울 곳은 대도시에 몰려 있습니다. 2 자료로 확인하다: AI를 쓰는 중3~고3 중 숙제·수행평가 글을 AI에 맡긴 비율 56.3%, 수도권 대학 논술전형 신입생 중 읍·면 고교 출신 비율 2.8%. 3 서비스를 기획하다: 기존 서비스 3종과 비교한 뒤 대신 써 주지 않고 질문으로 돕기로 했습니다. 4 결과로 점검하다: 앱에서 바로 쓸 수 있는 논제 0/30에서 30/30, 틀린 맞춤법을 쓴 그대로 읽기 8/20에서 16/20"></a>
 
 **맡은 일**　자료 조사와 서비스 비교, 논제 콘텐츠 72문항, 논제 추천 AI, 손글씨 인식, 메모봇 (2026.12, 2인 팀)
 
@@ -17,7 +17,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://hayoung-create.github.io/PickCU/"><img src="./assets/pickcu.png" width="100%" alt="운동 끝나고 5천 원으로 뭐 먹지? 영양 편의점. 기존 방법 4가지를 비교해 빈틈을 찾고, 말 한마디로 영양 조합 5개를 추천합니다. 문장 해석 정확도를 62.5%에서 85.8%로 높였습니다. 문장 해석 AI 담당, 4인 팀"></a>
+<a href="https://hayoung-create.github.io/PickCU/"><img src="./assets/pickcu.png" width="100%" alt="운동 끝나고 5천 원으로 뭐 먹지? 영양 편의점. 기존 방법 4가지를 비교해 빈틈을 찾고, 말 한마디로 영양 조합 5개를 추천합니다. 문장 해석 정확도를 62.5%에서 85.8%로 높였습니다. 최종 기획·문장 해석 AI 담당, 4인 팀"></a>
 <p><a href="https://hayoung-create.github.io/PickCU/">프로젝트 페이지</a> · <a href="https://hayoung-create.github.io/PickCU/images/demo.mp4">시연 영상</a> · <a href="https://github.com/hayoung-create/PickCU/blob/main/%EC%98%81%EC%96%91%ED%8E%B8%EC%9D%98%EC%A0%90_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf">발표자료</a> · <a href="https://github.com/nnujabes/Pick_CU/tree/main/members/hayoung">내가 쓴 코드</a> · <a href="https://github.com/hayoung-create/PickCU">GitHub</a></p>
 </td>
 <td width="50%" valign="top">
@@ -45,8 +45,8 @@
 
 **동국대학교**　통계학과 졸업 (주전공), 회계학과 (복수전공)<br>
 **자격증**　사회조사분석사 2급, SQLD, 빅데이터분석기사 필기 합격 (실기 예정)<br>
-**수상**　K-Digital Training 최종 프로젝트 최우수상 (2026.12, 조선논술대전)<br>
-　　　동국대학교 성적우수상 (2017, 2018)<br>
+**수상**　DAIVE 1기(K-Digital Training) 최종 프로젝트 최우수상 (2026.12, 조선논술대전)<br>
+　　　동국대학교 성적우수장학금 (2017, 2018)<br>
 **교육**　K-Digital Training LLM 과정
 
 ## 연락처
