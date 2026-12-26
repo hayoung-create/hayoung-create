@@ -1,4 +1,4 @@
-<a href="https://hayoung-create.github.io/Joseon_Essay_Contest/"><img src="./assets/hero.svg" width="100%" alt="학습자가 막히는 곳을 찾아 콘텐츠로 풀어냅니다. 박하영, 서비스·콘텐츠 기획. 동국대학교 통계학과 졸업(회계학과 복수전공), 사회조사분석사 2급, SQLD, 빅데이터분석기사 필기 합격(실기 예정)"></a>
+<a href="https://hayoung-create.github.io/portfolio/"><img src="./assets/hero.svg" width="100%" alt="학습자가 막히는 곳을 찾아 콘텐츠로 풀어냅니다. 박하영, 서비스·콘텐츠 기획. 동국대학교 통계학과 졸업(회계학과 복수전공), 사회조사분석사 2급, SQLD, 빅데이터분석기사 필기 합격(실기 예정)"></a>
 
 학원에서 가르치고 상담하며 본 어려움을 **통계와 공공데이터, 기존 서비스 비교**로 확인하고, 필요한 콘텐츠와 기능을 기획합니다. AI로 직접 만들어 결과까지 점검합니다.
 
