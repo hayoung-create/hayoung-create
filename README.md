@@ -1,6 +1,6 @@
-<a href="https://hayoung-create.github.io/Joseon_Essay_Contest/"><img src="./assets/hero.png" width="100%" alt="불편을 조사하고 배움을 기획합니다. 박하영, 서비스·콘텐츠 기획. 동국대학교 통계학과 졸업(회계학과 복수전공), 사회조사분석사 2급, SQLD, 빅데이터분석기사 필기 합격(실기 예정)"></a>
+<a href="https://hayoung-create.github.io/Joseon_Essay_Contest/"><img src="./assets/hero.png" width="100%" alt="학습자가 막히는 곳을 찾아 콘텐츠로 풀어냅니다. 박하영, 서비스·콘텐츠 기획. 동국대학교 통계학과 졸업(회계학과 복수전공), 사회조사분석사 2급, SQLD, 빅데이터분석기사 필기 합격(실기 예정)"></a>
 
-사람들이 어디서 막히는지 **통계와 공공데이터, 기존 서비스 비교**로 확인하고, 필요한 콘텐츠와 기능을 기획합니다. AI로 직접 만들어 결과까지 점검합니다.
+학원에서 가르치고 상담하며 본 어려움을 **통계와 공공데이터, 기존 서비스 비교**로 확인하고, 필요한 콘텐츠와 기능을 기획합니다. AI로 직접 만들어 결과까지 점검합니다.
 
 **[웹 포트폴리오 보기 →](https://hayoung-create.github.io/portfolio/)**
 
@@ -33,11 +33,11 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://hayoung-create.github.io/restaurant_survival/"><img src="./assets/restaurant.png" width="100%" alt="여기에 가게를 열어도 될까? 음식점 생존율 예측. 서울 음식점 공공데이터 53만 건을 정제하고 분석해 1·3·5년 생존 가능성을 비교합니다. 데이터 분석·시각화 담당, 팀 프로젝트"></a>
+<a href="https://hayoung-create.github.io/restaurant_survival/"><img src="./assets/restaurant.png" width="100%" alt="여기에 가게를 열어도 될까? 음식점 생존 예측. 서울 음식점 공공데이터 53만 건을 정제하고 분석해 1·3·5년 생존 가능성을 비교합니다. 데이터 분석·시각화 담당, 팀 프로젝트"></a>
 <p><a href="https://hayoung-create.github.io/restaurant_survival/">프로젝트 페이지</a> · <a href="https://github.com/hayoung-create/restaurant_survival/blob/main/docs/restaurant_survival_portfolio.pdf">포트폴리오</a> · <a href="https://github.com/hayoung-create/restaurant_survival/tree/main/modeling">내가 쓴 코드</a> · <a href="https://github.com/hayoung-create/restaurant_survival">GitHub</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://hayoung-create.github.io/ClaimGuard/"><img src="./assets/claimguard.png" width="100%" alt="이 사고 사진, 진짜일까? ClaimGuard. 보험사기 현황과 심사 흐름을 조사하고, 의심 사진을 판단 근거와 함께 보여 줍니다. 시장조사·웹 화면 담당, 4인 팀"></a>
+<a href="https://hayoung-create.github.io/ClaimGuard/"><img src="./assets/claimguard.png" width="100%" alt="이 사고 사진, 진짜일까? ClaimGuard. 보험사기 현황과 심사 흐름을 조사하고, 의심 사진을 판단 근거와 함께 보여 줍니다. 조작 이미지 제작·모델 검증·웹 화면 담당, 4인 팀"></a>
 <p><a href="https://hayoung-create.github.io/ClaimGuard/">프로젝트 페이지</a> · <a href="https://www.youtube.com/watch?v=aQTq3eBxUcA">시연 영상</a> · <a href="https://github.com/hayoung-create/ClaimGuard/blob/main/docs/ClaimGuard_portfolio.pdf">포트폴리오</a> · <a href="https://github.com/hayoung-create/ClaimGuard/tree/main/dist">웹 화면 코드</a> · <a href="https://github.com/hayoung-create/ClaimGuard">GitHub</a></p>
 </td>
 </tr>
